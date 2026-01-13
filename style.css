@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+    background-image: url(beautiful-wallpaper-download-11.jpg);
+}
+
+h2 {
+    text-align: center;
+}
+
+form input {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+}
+
+table {
+    width: 90%;
+    margin-top: 20px;
+    background: white;
+    margin-bottom: 160PX;
+}
+footer {
+    padding: 15px;
+    width: 300px;
+    border-radius: 50%;
+    background-color: rgb(57, 57, 129);
+    color: rgb(199, 199, 199);
+    text-align: center;
+}
+
